@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Count Properties</h1>
+    <div id="result"></div>
+    <script>
+        let book = { title: "JS", author: "ABC", pages: 300 };
+        document.getElementById("result").innerHTML = "Total Properties: " + Object.keys(book).length;
+        
+        // console.log(book);
+        // console.log("Total: " + Object.keys(book).length);
+    </script>
+</body>
+
+</html>

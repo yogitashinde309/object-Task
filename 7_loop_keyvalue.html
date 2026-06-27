@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>All Key-Value Pairs</h1>
+    <div id="result"></div>
+    <script>
+        let mobile = { brand: "Samsung", model: "S23", price: 70000 };
+        let str = "Brand: " + mobile.brand + "<br>Model: " + mobile.model + "<br>Price: " + mobile.price;
+        document.getElementById("result").innerHTML = str;
+
+
+        // console.log(mobile);
+        // for (let key in mobile) console.log(key + ": " + mobile[key]);
+    </script>
+</body>
+
+</html>

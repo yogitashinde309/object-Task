@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Delete Salary</h1>
+    <div id="result"></div>
+    <script>
+        let employee = { name: "John", salary: 60000, role: "Dev" };
+        delete employee.salary;
+        document.getElementById("result").innerHTML = "Name: " + employee.name + "<br>Role: " + employee.role;
+
+        // console.log(employee);
+        // console.log("Salary deleted");
+    </script>
+</body>
+
+</html>

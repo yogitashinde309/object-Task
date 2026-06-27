@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Highest Score</h1>
+    <div id="result"></div>
+    <script>
+        let scores = { Ali: 95, Sara: 88, John: 92 };
+        let max = Math.max(...Object.values(scores));
+        let name = Object.keys(scores).find(k => scores[k] === max);
+        document.getElementById("result").innerHTML = "Name: " + name + "<br>Score: " + max;
+
+        
+        // console.log(scores);
+        // console.log("Topper: " + name + ", Score: " + max);
+    </script>
+</body>
+
+</html>
